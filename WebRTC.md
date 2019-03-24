@@ -36,7 +36,7 @@ For example:(the different thing is there is not a transfer server for WebRTC, i
    
 * Audio/Video Capture, Encode and Transport
 * Audio/Video Receive, Decode and Display
-* Audio Process
+* Audio Process,Acoustic Echo Canceler, Noise Supression...
 
 
 ## sample:
